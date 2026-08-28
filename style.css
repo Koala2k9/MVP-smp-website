@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Minecraft', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    position: relative;
+}
+
+/* Video Background */
+#bg-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -2;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+}
+
+/* Overlay làm tối nền video */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.25);
+    z-index: -1;
+}
+
+/* Logo góc trên bên phải */
+.top-logo {
+    position: absolute;
+    top: 25px;
+    right: 35px;
+    width: 180px;
+    height: auto;
+    filter: drop-shadow(0 4px 10px rgba(0,0,0,0.5));
+    z-index: 10;
+}
+
+/* Khung nội dung trung tâm */
+.container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 5;
+    width: 90%;
+    max-width: 900px;
+}
+
+/* Banner Scroll (Hình cuộn thư hồng) */
+.ip-scroll-banner {
+    position: relative;
+    border: 3px solid #ff77d6;
+    border-radius: 20px;
+    padding: 12px 60px;
+    background: rgba(20, 10, 20, 0.4);
+    box-shadow: 0 0 15px #ff77d6, inset 0 0 15px rgba(255, 119, 214, 0.5);
+    margin-bottom: 25px;
+    transform: rotate(-3deg);
+}
+
+.ip-scroll-banner::before,
+.ip-scroll-banner::after {
+    content: '';
+    position: absolute;
+    top: -10px;
+    width: 14px;
+    height: calc(100% + 20px);
+    background: #ff77d6;
+    border-radius: 5px;
+    box-shadow: 0 0 8px #ff77d6;
+}
+
+.ip-scroll-banner::before { left: -10px; }
+.ip-scroll-banner::after { right: -10px; }
+
+.scroll-content {
+    font-size: 1.8rem;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px #000, 0 0 10px #ff77d6;
+    letter-spacing: 2px;
+}
+
+/* Tiêu đề */
+.title {
+    font-size: 2.2rem;
+    letter-spacing: 3px;
+    text-shadow: 3px 3px 0px #000;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 0px #000;
+    margin-bottom: 30px;
+}
+
+/* Nút bấm hiệu ứng kính mờ (Glassmorphism) */
+.glass-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    text-shadow: 1px 1px 2px #000;
+}
+
+.glass-btn:hover {
+    background: rgba(255, 255, 255, 0.35);
+    border-color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255, 255, 255, 0.4);
+}
+
+/* Bố cục nút JOIN US NOW */
+.main-btn-wrapper {
+    margin-bottom: 25px;
+    width: 100%;
+}
+
+.btn-join {
+    padding: 15px 80px;
+    font-size: 1.3rem;
+}
+
+/* Bố cục 3 nút bên dưới */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.social-links .glass-btn {
+    flex: 1;
+    max-width: 220px;
+    padding: 14px 0;
+}

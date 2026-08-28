@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang=vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MVP SMP | SEASON 4.7</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font chữ Minecraft pixel -->
+    <link href="https://fonts.cdnfonts.com/css/minecraft-4" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Video Background -->
+    <video autoplay muted loop id="bg-video">
+        <!-- Thay 'background.mp4' bằng đường dẫn video của bạn -->
+        <source src="background.mp4" type="video/mp4">
+    </video>
+
+    <!-- Nhạc nền -->
+    <!-- Thay 'music.mp3' bằng đường dẫn file nhạc của bạn -->
+    <audio id="bg-music" loop src="music.mp3"></audio>
+
+    <!-- Overlay lớp màng tối nhẹ -->
+    <div class="overlay"></div>
+
+    <!-- Logo MVP SMP ở góc trên bên phải -->
+    <!-- Dùng file ảnh logo đã xóa nền đặt tên là logo.png -->
+    <img src="logo.png" alt="MVP SMP Logo" class="top-logo">
+
+    <!-- Nội dung chính giữa màn hình -->
+    <div class="container">
+        
+        <!-- Khung banner IP dạng cuộn thư (Scroll) -->
+        <div class="ip-scroll-banner">
+            <div class="scroll-content">
+                IP : mvp.misskona.baby
+            </div>
+        </div>
+
+        <!-- Tiêu đề chính -->
+        <h1 class="title">MVP SMP ! SEASON 4.7</h1>
+        <p class="subtitle">Be A Part Of The MVP Member!</p>
+
+        <!-- Nút JOIN US NOW! -->
+        <div class="main-btn-wrapper">
+            <!-- Thay đường dẫn href="#" bằng link của bạn -->
+            <a href="https://www.mvpverse.online/" class="glass-btn btn-join">JOIN US NOW!</a>
+        </div>
+
+        <!-- Các nút mạng xã hội phía dưới -->
+        <div class="social-links">
+            <!-- Thay đường dẫn href="#" bằng link Facebook, Discord, Tiktok của bạn -->
+            <a href="https://www.facebook.com/mvpsmp" class="glass-btn">FaceBook</a>
+            <a href="https://discord.com/invite/m2nHWNU9zn?fbclid=IwY2xjawT-dztwZG9mBWV4dG4DYWVtAjEwAGJyaWQRMUt3RWFVWEpWa01yeWN2ejdzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeZgP8LOUEMoJFxIordOAHfpRRte0X3Vo5VOZdA1Y90RGjOwDbXLz9niUDjPs_aem_CAiC1Q3rmwKjc_L_XCg3AQ" class="glass-btn">Discord</a>
+            <a href="https://www.tiktok.com/@mvpsmptok?fbclid=IwY2xjawT-d2RwZG9mBWV4dG4DYWVtAjExAHNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR5NuXvJnPT9h22b_sh2SLAiYWGFVi80vYfJ0FCW93nroIB9XXVWOqCWBbho0g_aem___x6-rstj-Y-yXMBuq7RlQ" class="glass-btn">Tiktok</a>
+        </div>
+
+    </div>
+
+    <!-- Script xử lý tự động phát nhạc khi người dùng tương tác -->
+    <script>
+        document.addEventListener('click', function() {
+            var audio = document.getElementById('bg-music');
+            if (audio.paused) {
+                audio.play();
+            }
+        }, { once: true });
+    </script>
+
+</body>
+</html>
